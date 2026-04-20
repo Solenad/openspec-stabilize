@@ -1,0 +1,10 @@
+# .gitignore
+node_modules/
+coverage/
+.env
+
+# .npmignore
+# Exclude test files and CI config
+tests/
+.github/
+*.md
