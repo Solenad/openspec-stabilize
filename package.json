@@ -1,0 +1,21 @@
+{
+  "name": "openspec-stabilize",
+  "version": "1.0.0",
+  "description": "A modified openspec workflow that initializes with a stabilization phase.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Solenad/openspec-stabilize.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Solenad/openspec-stabilize/issues"
+  },
+  "homepage": "https://github.com/Solenad/openspec-stabilize#readme"
+}
